@@ -1,0 +1,131 @@
+.mobile-page {
+  background-color: #fae1f4;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  box-sizing: border-box;
+  font-family: 'Patrick Hand', cursive;
+  overflow: hidden;
+}
+
+.mobile-frame {
+  border: 3px solid black;
+  border-radius: 35px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 15px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* HEADER */
+.mobile-url { font-family: 'VT323', monospace; font-size: 1.6rem; text-align: center; margin-bottom: 5px; }
+.mobile-nav { font-family: 'VT323', monospace; font-size: 1.3rem; display: flex; gap: 15px; align-self: flex-end; margin-bottom: 5px; }
+.mobile-logo-group { display: flex; align-items: center; gap: 10px; margin-bottom: 5px; }
+.sticker-diamond { width: 80px; transform: rotate(-5deg); }
+.presents-text-mobile { font-size: 1.4rem; margin: 0; }
+
+/* TITLE */
+.mobile-title {
+  font-family: 'Patrick Hand', cursive;
+  font-size: 2.2rem;
+  font-weight: 900;
+  text-align: center;
+  margin: 10px 0 15px 0;
+  line-height: 1;
+  color: #1a1a1a;
+  white-space: nowrap;
+}
+
+/* HERO AREA */
+.mobile-hero-area {
+  flex: 1;
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* MOTTO */
+.mobile-motto {
+  font-size: 1.5rem;
+  width: 65%;
+  line-height: 1.1;
+  margin: 0;
+  position: relative;
+  z-index: 10;
+}
+
+/* BRATZ STICKER */
+.sticker-bratz {
+  width: 60px;
+  margin: 10px 0 10px 40px;
+  transform: rotate(5deg);
+  z-index: 10;
+  border: 2px solid white;
+  border-radius: 8px;
+  display: block;
+}
+
+/* 2ND PARAGRAPH */
+.mobile-footer-text {
+  font-size: 1.3rem;
+  width: 60%;
+  line-height: 1.2;
+  margin: 0;
+  position: relative;
+  z-index: 10;
+}
+
+/* --- FIX 1: BIGGER 'MAKE IT HAPPEN' STICKER --- */
+.sticker-make {
+  width: 135px; /* Increased from 90px */
+  margin-top: 1px;
+  position: relative;
+  z-index: 10;
+  transform: rotate(-2deg); /* Added slight tilt for style */
+}
+
+/* BOXING IMAGE */
+.img-boxing {
+  height: 55vh;
+  max-height: 450px; 
+  position: absolute;
+  right: -50px;
+  bottom: 65px;
+  z-index: 1;
+}
+
+/* --- FIX 2: GOOGLE BUTTON --- */
+.mobile-signin-btn {
+  background: white;
+  border: 3px solid black !important; /* Forces black border */
+  border-radius: 50px;
+  padding: 10px 0;
+  width: 90%;
+  max-width: 260px;
+  font-family: 'VT323', monospace;
+  font-size: 2.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 4px 4px 0px black;
+  cursor: pointer;
+  z-index: 20;
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  outline: none; /* Removes weird blue selection lines */
+}
+
+.mobile-signin-btn:active {
+  transform: translateX(-50%) translate(2px, 2px);
+  box-shadow: 2px 2px 0px black;
+}

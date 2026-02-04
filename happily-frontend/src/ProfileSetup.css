@@ -1,0 +1,133 @@
+/* src/ProfileSetup.css */
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+/* Main Background */
+.profile-container {
+  width: 100vw;
+  height: 100vh;
+  background: #fae1f4; /* Pink */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'VT323', monospace;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* The ID Card Box */
+.id-card {
+  background: white;
+  border: 4px solid black;
+  border-radius: 25px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 10px 10px 0px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+/* Typography */
+.id-title {
+  font-size: 3rem;
+  margin: 0 0 10px 0;
+  text-decoration: underline;
+}
+
+.id-subtitle {
+  margin-bottom: 30px;
+  color: #666;
+  font-size: 1.2rem;
+}
+
+/* Input Groups */
+.input-group {
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.input-label {
+  font-size: 1.8rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Button Rows */
+.btn-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* Selection Buttons (Boy/Girl/Flags) */
+.selection-btn {
+  flex: 1;
+  padding: 15px;
+  font-family: 'VT323', monospace;
+  font-size: 1.5rem;
+  border: 2px dashed #ccc;
+  background: white;
+  color: #ccc;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+  border-radius: 12px;
+}
+
+/* Active State (When clicked) */
+.selection-btn.active {
+  border: 3px solid black;
+  background: #fae1f4;
+  color: black;
+  transform: scale(1.05);
+  box-shadow: 3px 3px 0px black;
+}
+
+/* Specific Colors for Flags */
+.selection-btn.green-flag.active {
+  border-color: #28a745;
+  color: #28a745;
+  background: #e6fffa;
+  box-shadow: 3px 3px 0px #28a745;
+}
+
+.selection-btn.red-flag.active {
+  border-color: #dc3545;
+  color: #dc3545;
+  background: #ffe6e6;
+  box-shadow: 3px 3px 0px #dc3545;
+}
+
+/* Enter Lobby Button */
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  font-family: 'VT323', monospace;
+  font-size: 2rem;
+  background: #fae1f4;
+  border: 3px solid black;
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 5px 5px 0px black;
+  transition: all 0.1s;
+  margin-top: 10px;
+}
+
+.submit-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px black;
+}
+
+/* 📱 MOBILE ADJUSTMENTS */
+@media (max-width: 600px) {
+  .id-card {
+    padding: 1.5rem; /* Less padding on small screens */
+    width: 95%; /* Take up most of width */
+  }
+  
+  .id-title { font-size: 2.5rem; }
+  
+  .selection-btn {
+    padding: 12px;
+    font-size: 1.3rem; /* Still readable */
+  }
+}
